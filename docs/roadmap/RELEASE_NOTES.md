@@ -2,7 +2,9 @@
 
 **Status: current**
 **Language policy:** New public release entries are maintained in English followed by equivalent Japanese. Historical entries retain their existing language.
-**Last synchronized:** 2026-10-20
+**Last synchronized:** 2026-12-07
+
+**Development freeze (2026-12-07):** At the maintainer's decision, active development and release preparation are suspended to concentrate resources on [lngnb](https://github.com/nkkmd/lngnb). Toitoi's inquiry-centered design, source code, and validation records are preserved for possible resumption. The latest public release remains v0.9.0; v1.0.0 is not released. No new features, pilot execution, release tagging, or publication are authorized without an explicit maintainer decision. This freeze does not establish protocol compatibility with lngnb or approve any outstanding release gate. See the [release record](./V1.0.0_RELEASE_RECORD.md).
 
 ## v1.0.0 candidate
 
@@ -56,6 +58,8 @@ Related documents:
 - [`V1.0.0_DOCUMENTATION_LANGUAGE_MIGRATION.md`](./V1.0.0_DOCUMENTATION_LANGUAGE_MIGRATION.md)
 
 ---
+
+**開発凍結（2026-12-07）:** 管理者の方針により、開発リソースを[lngnb](https://github.com/nkkmd/lngnb)に集中するため、新規開発と公開準備を凍結します。問いを中心とするToitoiの設計、ソースコード、検証記録は、将来の再開に備えて保全します。最新公開版はv0.9.0のままで、v1.0.0は未公開です。管理者の明示的な判断なしに、新機能の開発、実参加者による試行、リリースタグの作成、公開を行いません。凍結はlngnbとのプロトコル互換性や、未完了の公開条件の承認を意味しません。 詳細は[リリース記録](./V1.0.0_RELEASE_RECORD.md)を参照してください。
 
 ## v1.0.0候補
 

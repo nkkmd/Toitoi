@@ -2,6 +2,10 @@
 
 This file defines the working rules for coding agents and automated contributors in the Toitoi repository.
 
+## Development freeze (2026-12-07)
+
+The maintainer has suspended active development, pilot execution, and release preparation to concentrate resources on lngnb. Until explicit authorization to resume, restrict work to preservation, status inspection, and specifically authorized maintenance. Preserve published tags, the merged v1.0.0 candidate, historical branches, evidence, and license boundaries. Do not introduce features, execute a participant pilot, publish v1.0.0, or assume lngnb compatibility. Read `docs/roadmap/V1.0.0_RELEASE_RECORD.md` for the freeze record and resumption conditions. All existing safety and review requirements remain in force.
+
 ## Repository purpose
 
 Toitoi is an experimental, protocol-independent digital commons for circulating and evolving inquiries. Preserve the separation between semantic Canonical Events and protocol-specific transport representations.

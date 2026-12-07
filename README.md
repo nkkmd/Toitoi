@@ -10,13 +10,15 @@
 **Latest public release: v0.9.0**
 **v1.0.0 implementation: PR #39 merged into main; not yet released**
 **Language status:** English and Japanese sections are maintained as equivalent.
-**Last synchronized:** 2026-10-20
+**Last synchronized:** 2026-12-07
 
 *[日本語は下に続きます]*
 
 Toitoi is a decentralized protocol platform and digital commons for sharing and evolving agroecological knowledge through **inquiries** rather than universal answers.
 
 It follows the philosophy of [Letting Go of Technology in Agriculture](./docs/essays/Letting-Go-of-Technology-in-Agriculture.md). Local observations remain grounded in their own context, while transport-independent Canonical Events allow inquiries to be reviewed, compared, derived, searched, replayed, and delivered across distributed systems.
+
+**Development freeze (2026-12-07):** At the maintainer's decision, active development and release preparation are suspended to concentrate resources on [lngnb](https://github.com/nkkmd/lngnb). Toitoi's inquiry-centered design, source code, and validation records are preserved for possible resumption. The latest public release remains v0.9.0; v1.0.0 is not released. No new features, pilot execution, release tagging, or publication are authorized without an explicit maintainer decision. This freeze does not establish protocol compatibility with lngnb or approve any outstanding release gate. See the [release record](./docs/roadmap/V1.0.0_RELEASE_RECORD.md) for preservation and resumption conditions.
 
 ## v1.0.0 candidate
 
@@ -122,11 +124,13 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md), [SECURITY.md](./SECURITY.md), and [LIC
 **最新の公開リリース: v0.9.0**
 **v1.0.0実装: PR #39をmainへ統合済み（正式公開前）**
 **言語状態:** 英語版と日本語版は同等の内容として管理します。
-**最終同期日:** 2026-10-20
+**最終同期日:** 2026-12-07
 
 Toitoiは、地域固有の観察から生まれる**問い**を共有し、検討・比較・派生・検索できる分散型の基盤です。アグロエコロジーの知識を、普遍的な「答え」ではなく、それぞれの地域の文脈を保った問いとして育てるコモンズを目指しています。
 
 『[テクノロジーを手放す農業論](./docs/essays/Tech-wo-Tebanasu-Nogyoron.md)』の思想に基づき、通信方式に依存しないCanonical Eventを通じて、問いの再処理や分散システム間での配送にも対応します。
+
+**開発凍結（2026-12-07）:** 管理者の方針により、開発リソースを[lngnb](https://github.com/nkkmd/lngnb)に集中するため、新規開発と公開準備を凍結します。問いを中心とするToitoiの設計、ソースコード、検証記録は、将来の再開に備えて保全します。最新公開版はv0.9.0のままで、v1.0.0は未公開です。管理者の明示的な判断なしに、新機能の開発、実参加者による試行、リリースタグの作成、公開を行いません。凍結はlngnbとのプロトコル互換性や、未完了の公開条件の承認を意味しません。 保全・再開条件は[リリース記録](./docs/roadmap/V1.0.0_RELEASE_RECORD.md)を参照してください。
 
 ## v1.0.0候補
 
